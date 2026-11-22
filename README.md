@@ -11,10 +11,15 @@ Pending requests are tracked, since exports usually arrive days later with a lin
   providers without one, and tracks pending exports.
 - `chatgpt-data-export`: ChatGPT / OpenAI export, via chatgpt.com Data controls or the OpenAI
   privacy portal.
+- `reddit-data-export`: Reddit data request form, or email when locked out.
+- `x-data-export`: X (Twitter) archive from account settings.
+- `facebook-data-export`: Facebook "Export your information" (HTML or JSON), plus the separate
+  Messenger encrypted-chat backup.
+- `linkedin-data-export`: LinkedIn archive from Data Privacy settings, or the data access form.
 
 ## Planned providers
 
-Google Takeout, Reddit. Contributions welcome: see `references/provider-template.md`.
+Google Takeout, Instagram. Contributions welcome: see `references/provider-template.md`.
 
 ## Requirements
 

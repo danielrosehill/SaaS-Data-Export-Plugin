@@ -13,8 +13,12 @@ of requests, because most exports arrive days later by email with a short-lived 
 | Provider | Skill | Method |
 |---|---|---|
 | ChatGPT / OpenAI | `chatgpt-data-export` | Browser (settings) or privacy portal |
+| Reddit | `reddit-data-export` | Browser (data request form) or email; up to 30 days |
+| X (Twitter) | `x-data-export` | Browser (settings, password + code) or privacy form |
+| Facebook | `facebook-data-export` | Browser (Export your information); 4-day download window |
+| LinkedIn | `linkedin-data-export` | Browser (Data Privacy settings) or data access form; 72 h link |
 
-Planned (not written yet): Google Takeout, Reddit. Add one with `references/provider-template.md`.
+Planned (not written yet): Google Takeout, Instagram. Add one with `references/provider-template.md`.
 
 ## Steps
 
