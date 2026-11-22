@@ -1,0 +1,12 @@
+{
+  "name": "saas-data-export",
+  "version": "1.0.0",
+  "description": "Request your personal data exports from SaaS providers (ChatGPT first), via browser automation or guided manual steps, and track them until downloaded.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "url": "https://github.com/danielrosehill"
+  },
+  "repository": "https://github.com/danielrosehill/SaaS-Data-Export-Plugin",
+  "license": "MIT",
+  "keywords": ["data-export", "gdpr", "privacy-request", "takeout", "backup", "browser-automation"]
+}
