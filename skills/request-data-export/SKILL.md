@@ -13,6 +13,7 @@ of requests, because most exports arrive days later by email with a short-lived 
 | Provider | Skill | Method |
 |---|---|---|
 | ChatGPT / OpenAI | `chatgpt-data-export` | Browser (settings) or privacy portal |
+| ChatGPT Business workspace | `chatgpt-business-export` | Browser (admin console, Members > Export data) |
 | Reddit | `reddit-data-export` | Browser (data request form) or email; up to 30 days |
 | X (Twitter) | `x-data-export` | Browser (settings, password + code) or privacy form |
 | Facebook | `facebook-data-export` | Browser (Export your information); 4-day download window |

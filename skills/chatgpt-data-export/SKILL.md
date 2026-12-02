@@ -54,8 +54,9 @@ including the mobile paths:
 
 ## Notes
 
-- Not available for ChatGPT Business, Enterprise or ChatGPT for Healthcare workspaces: the
-  workspace owner has to export. ChatGPT Edu depends on role and admin settings.
+- Not available from a member's own settings in ChatGPT Business, Enterprise or ChatGPT for
+  Healthcare workspaces. For **Business**, the owner/admin exports from the admin console: skill
+  `chatgpt-business-export`. ChatGPT Edu depends on role and admin settings.
 - Not available while logged out (use Route B).
 - No numeric rate limit is documented, but wait for a pending export before requesting another.
 - An export does not restore deleted chats.

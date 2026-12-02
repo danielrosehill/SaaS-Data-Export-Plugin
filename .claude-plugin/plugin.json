@@ -1,6 +1,6 @@
 {
   "name": "saas-data-export",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Request your personal data exports from SaaS providers (ChatGPT, Reddit, X, Facebook, LinkedIn), via browser automation or guided manual steps, and track them until downloaded.",
   "author": {
     "name": "Daniel Rosehill",

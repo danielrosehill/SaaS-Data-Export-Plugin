@@ -9,6 +9,8 @@ Pending requests are tracked, since exports usually arrive days later with a lin
 
 - `request-data-export`: entry point. Routes to a provider skill, researches the official flow for
   providers without one, and tracks pending exports.
+- `chatgpt-business-export`: ChatGPT Business workspace export, by the owner/admin from the admin console
+  (Members > ••• > Export data); the route members' own settings and the privacy portal don't offer.
 - `chatgpt-data-export`: ChatGPT / OpenAI export, via chatgpt.com Data controls or the OpenAI
   privacy portal.
 - `reddit-data-export`: Reddit data request form, or email when locked out.
